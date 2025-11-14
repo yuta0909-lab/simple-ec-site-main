@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>カート一覧</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <h1>カート一覧</h1>
+
+    <div >
+        <p>カートに登録された商品はありません。</p>
+    </div>
+
+    <div>
+        <table>
+            <thead>
+                <tr>
+                    <th>商品名</th>
+                    <th>画像</th>
+                    <th>価格</th>
+                    <th>操作</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <a>商品名</a>
+                    </td>
+                    <td>
+                        <img alt="商品画像" width="100"/>
+                    </td>
+                    <td>1000</td>
+                    <td>
+                        <form method="post">
+                            <button type="submit" class="btn btn-danger">カートから削除</button>
+                        </form>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p><a th:href="@{/}">トップページへ戻る</a></p>
+</body>
+</html>
